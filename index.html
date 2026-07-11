@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ExpoTech 2026 - El evento tecnológico líder organizado por la Escuela Profesional de Ingeniería de Sistemas e Informática. Regístrate hoy.">
+  <title>ExpoTech 2026 | Escuela Profesional de Ingeniería de Sistemas e Informática</title>
+  
+  <!-- Font Awesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ==================== HEADER & NAV ==================== -->
+  <header id="main-header">
+    <div class="container header-container">
+      <a href="#inicio" class="logo-wrapper">
+        <img src="images/logo.svg" alt="Universidad Continental" class="logo-img" id="header-logo">
+        <span class="brand-divider">|</span>
+        <span>EXPO<span class="gradient-text">TECH</span> 2026</span>
+      </a>
+      
+      <nav aria-label="Navegación principal">
+        <ul class="nav-links" id="nav-menu">
+          <li><a href="#inicio" class="nav-link">INICIO </a></li>
+          <li><a href="#ponentes" class="nav-link">PONENTES</a></li>
+          <li><a href="#inscripcion" class="nav-link">QUIERO SER PARTE</a></li>
+          <li><button class="btn-nav" id="btn-quick-info">Más Info</button></li>
+        </ul>
+      </nav>
+      
+      <button class="hamburger" id="mobile-toggle" aria-label="Abrir menú de navegación" aria-controls="nav-menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main class="views-wrapper">
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="hero view-section active-view" id="inicio">
+      <div class="container hero-wrap">
+        <div class="hero-img-wrap">
+          <img src="images/et.png" alt="ExpoTech 2026" class="hero-img">
+        </div>
+        <div class="hero-info">
+          <div class="hero-tag">
+            <i class="fa-solid fa-atom"></i>
+            <span>Evento Tecnológico Exclusivo 2026</span>
+          </div>
+          <h1 class="hero-title">
+            Descubre el Futuro <br>
+            <span class="gradient-text">Tecnológico</span>
+          </h1>
+          <p class="hero-description">
+            Únete al mayor encuentro tecnológico de la Escuela Profesional de Ingeniería de Sistemas e Informática. Conéctate con líderes de la industria, expande tus conocimientos y lidera la innovación digital.
+          </p>
+          
+          <div class="hero-ctas">
+            <button class="btn-primary" id="hero-cta">
+              <i class="fa-solid fa-right-to-bracket"></i>
+              <span>Inscribirse Ahora</span>
+            </button>
+            <a href="#ponentes" class="btn-secondary">
+              <span>Ver Ponentes</span>
+              <i class="fa-solid fa-arrow-down"></i>
+            </a>
+          </div>
+
+          <div class="hero-sponsors-strip" aria-label="Aliados tecnológicos del evento">
+            <span class="hero-sponsors-label">Aliados del evento</span>
+            <div class="hero-sponsors-track-outer">
+              <div class="hero-sponsors-track">
+                <span class="hero-sponsor-pill"><i class="fa-brands fa-aws"></i>AWS</span>
+                <span class="hero-sponsor-pill"><i class="fa-brands fa-microsoft"></i>Microsoft</span>
+                <span class="hero-sponsor-pill"><i class="fa-brands fa-google"></i>Google Cloud</span>
+                <span class="hero-sponsor-pill"><i class="fa-brands fa-docker"></i>Docker</span>
+                <span class="hero-sponsor-pill"><i class="fa-brands fa-github"></i>GitHub</span>
+                <span class="hero-sponsor-pill"><i class="fa-brands fa-linux"></i>Linux</span>
+                <span class="hero-sponsor-pill"><i class="fa-brands fa-python"></i>Python</span>
+                <span class="hero-sponsor-pill"><i class="fa-solid fa-database"></i>PostgreSQL</span>
+                <span class="hero-sponsor-pill"><i class="fa-brands fa-node-js"></i>Node.js</span>
+                <span class="hero-sponsor-pill"><i class="fa-solid fa-robot"></i>TensorFlow</span>
+                <span class="hero-sponsor-pill" aria-hidden="true"><i class="fa-brands fa-aws"></i>AWS</span>
+                <span class="hero-sponsor-pill" aria-hidden="true"><i class="fa-brands fa-microsoft"></i>Microsoft</span>
+                <span class="hero-sponsor-pill" aria-hidden="true"><i class="fa-brands fa-google"></i>Google Cloud</span>
+                <span class="hero-sponsor-pill" aria-hidden="true"><i class="fa-brands fa-docker"></i>Docker</span>
+                <span class="hero-sponsor-pill" aria-hidden="true"><i class="fa-brands fa-github"></i>GitHub</span>
+                <span class="hero-sponsor-pill" aria-hidden="true"><i class="fa-brands fa-linux"></i>Linux</span>
+                <span class="hero-sponsor-pill" aria-hidden="true"><i class="fa-brands fa-python"></i>Python</span>
+                <span class="hero-sponsor-pill" aria-hidden="true"><i class="fa-solid fa-database"></i>PostgreSQL</span>
+                <span class="hero-sponsor-pill" aria-hidden="true"><i class="fa-brands fa-node-js"></i>Node.js</span>
+                <span class="hero-sponsor-pill" aria-hidden="true"><i class="fa-solid fa-robot"></i>TensorFlow</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="countdown-container" aria-label="Tiempo restante para el evento">
+            <div class="countdown-box">
+              <div class="countdown-value" id="days">00</div>
+              <div class="countdown-label">Días</div>
+            </div>
+            <div class="countdown-box">
+              <div class="countdown-value" id="hours">00</div>
+              <div class="countdown-label">Horas</div>
+            </div>
+            <div class="countdown-box">
+              <div class="countdown-value" id="minutes">00</div>
+              <div class="countdown-label">Min</div>
+            </div>
+            <div class="countdown-box">
+              <div class="countdown-value" id="seconds">00</div>
+              <div class="countdown-label">Seg</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PONENTES SECTION ==================== -->
+    <section class="section view-section" id="ponentes">
+      <div class="container">
+        <h2 class="section-title">Ponentes <span class="gradient-text-alt">Destacados</span></h2>
+        <p class="section-subtitle">
+          Aprende de expertos de primer nivel que están redefiniendo el rumbo de la tecnología, la inteligencia artificial y el desarrollo de software a nivel global.
+        </p>
+        
+        <!-- Categorías de Ponentes (Filtro) -->
+        <div class="filter-container">
+          <button class="filter-btn active" data-filter="all">Todos</button>
+          <button class="filter-btn" data-filter="ai-ml">AI & ML</button>
+          <button class="filter-btn" data-filter="cybersecurity">Ciberseguridad</button>
+          <button class="filter-btn" data-filter="devops">DevOps & Cloud</button>
+        </div>
+        
+        <div class="speakers-grid">
+          <!-- Speaker Card 1 -->
+          <article class="speaker-card" data-category="ai-ml" data-id="peralta">
+            <div class="speaker-img-box">
+              <img src="images/speaker1.png" alt="Dr. Alejandro Peralta" class="speaker-img">
+              <div class="speaker-socials">
+                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="speaker-social-btn" aria-label="LinkedIn de Alejandro Peralta"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="speaker-social-btn" aria-label="Twitter de Alejandro Peralta"><i class="fa-brands fa-x-twitter"></i></a>
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="speaker-social-btn" aria-label="GitHub de Alejandro Peralta"><i class="fa-brands fa-github"></i></a>
+              </div>
+            </div>
+            <div class="speaker-info">
+              <h3 class="speaker-name">Dr. Alejandro Peralta</h3>
+              <div class="speaker-role">Especialista en IA & Deep Learning</div>
+              <p class="speaker-bio">
+                Líder de investigación en Inteligencia Artificial aplicada y ex-científico de datos en Google. Apasionado por crear modelos éticos y accesibles.
+              </p>
+              <div class="speaker-badge-container">
+                <span class="speaker-badge">AI & ML</span>
+                <span class="speaker-badge">Deep Learning</span>
+                <span class="speaker-badge">Keynote</span>
+              </div>
+            </div>
+          </article>
+          
+          <!-- Speaker Card 2 -->
+          <article class="speaker-card" data-category="cybersecurity" data-id="cardenas">
+            <div class="speaker-img-box">
+              <img src="images/speaker2.png" alt="Ing. Sofía Cárdenas" class="speaker-img">
+              <div class="speaker-socials">
+                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="speaker-social-btn" aria-label="LinkedIn de Sofía Cárdenas"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="speaker-social-btn" aria-label="Twitter de Sofía Cárdenas"><i class="fa-brands fa-x-twitter"></i></a>
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="speaker-social-btn" aria-label="GitHub de Sofía Cárdenas"><i class="fa-brands fa-github"></i></a>
+              </div>
+            </div>
+            <div class="speaker-info">
+              <h3 class="speaker-name">Ing. Sofía Cárdenas</h3>
+              <div class="speaker-role">Líder de Ciberseguridad</div>
+              <p class="speaker-bio">
+                Consultora de seguridad informática y auditora en infraestructuras críticas gubernamentales. Defensora de la privacidad digital y arquitecturas Zero-Trust.
+              </p>
+              <div class="speaker-badge-container">
+                <span class="speaker-badge">Cybersecurity</span>
+                <span class="speaker-badge">Zero-Trust</span>
+                <span class="speaker-badge">SecOps</span>
+              </div>
+            </div>
+          </article>
+          
+          <!-- Speaker Card 3 -->
+          <article class="speaker-card" data-category="devops" data-id="espinoza">
+            <div class="speaker-img-box">
+              <img src="images/speaker3.png" alt="Mag. Carlos Espinoza" class="speaker-img">
+              <div class="speaker-socials">
+                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="speaker-social-btn" aria-label="LinkedIn de Carlos Espinoza"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="speaker-social-btn" aria-label="Twitter de Carlos Espinoza"><i class="fa-brands fa-x-twitter"></i></a>
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="speaker-social-btn" aria-label="GitHub de Carlos Espinoza"><i class="fa-brands fa-github"></i></a>
+              </div>
+            </div>
+            <div class="speaker-info">
+              <h3 class="speaker-name">Mag. Carlos Espinoza</h3>
+              <div class="speaker-role">Arquitecto Cloud & DevOps</div>
+              <p class="speaker-bio">
+                Especialista en infraestructura en la nube escalable e integración continua. Consultor internacional y evangelista de Kubernetes y Terraform.
+              </p>
+              <div class="speaker-badge-container">
+                <span class="speaker-badge">DevOps</span>
+                <span class="speaker-badge">Kubernetes</span>
+                <span class="speaker-badge">AWS Cloud</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== INSCRIPCION SECTION ==================== -->
+    <section class="section view-section" id="inscripcion">
+      <div class="container">
+        <div class="register-container">
+          <div class="register-info">
+            <h2 class="register-info-title">Asegura tu <br>Cupo en <span class="gradient-text">ExpoTech</span></h2>
+            <p class="register-info-text">
+              Completa el formulario de inscripción a la derecha. Recibirás tu credencial digital y las instrucciones de acceso directamente en tu correo electrónico.
+            </p>
+            
+            <div class="register-benefits">
+              <div class="benefit-item">
+                <div class="benefit-icon"><i class="fa-solid fa-ticket"></i></div>
+                <div>
+                  <h4 class="benefit-title">Acceso Completo</h4>
+                  <p class="benefit-desc">Ingreso a todas las ponencias, paneles y exposiciones tecnológicas.</p>
+                </div>
+              </div>
+              
+              <div class="benefit-item">
+                <div class="benefit-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                <div>
+                  <h4 class="benefit-title">Certificado Oficial</h4>
+                  <p class="benefit-desc">Obtén una constancia digital firmada por la Escuela Profesional de Ingeniería de Sistemas.</p>
+                </div>
+              </div>
+              
+              <div class="benefit-item">
+                <div class="benefit-icon"><i class="fa-solid fa-briefcase"></i></div>
+                <div>
+                  <h4 class="benefit-title">Oportunidades de Networking</h4>
+                  <p class="benefit-desc">Interactúa con profesionales y reclutadores de las principales empresas de tecnología.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="register-form-box" id="register-form-container">
+            <form id="registration-form" novalidate>
+              <div class="form-group">
+                <label for="fullname" class="form-label">Nombre Completo *</label>
+                <div class="input-container">
+                  <input type="text" id="fullname" name="fullname" class="form-input" placeholder="Ej. Juan Pérez Ramos" required>
+                  <i class="fa-regular fa-user"></i>
+                </div>
+              </div>
+              
+              <div class="form-group">
+                <label for="email" class="form-label">Correo Electrónico *</label>
+                <div class="input-container">
+                  <input type="email" id="email" name="email" class="form-input" placeholder="Ej. juan.perez@continental.edu.pe" required>
+                  <i class="fa-regular fa-envelope"></i>
+                </div>
+              </div>
+              
+              <div class="form-group">
+                <label for="school" class="form-label">Escuela Profesional *</label>
+                <div class="input-container">
+                  <select id="school" name="school" class="form-input" required>
+                    <option value="" disabled selected>Selecciona tu escuela</option>
+                    <option value="Ingeniería de Sistemas e Informática">Ingeniería de Sistemas e Informática</option>
+                    <option value="Ingeniería Industrial">Ingeniería Industrial</option>
+                    <option value="Ingeniería Civil">Ingeniería Civil</option>
+                    <option value="Ingeniería Ambiental">Ingeniería Ambiental</option>
+                    <option value="Administración y Negocios">Administración y Negocios</option>
+                  </select>
+                  <i class="fa-solid fa-graduation-cap"></i>
+                  <i class="fa-solid fa-chevron-down select-arrow"></i>
+                </div>
+              </div>
+              
+              <button type="submit" class="btn-submit" id="btn-register">
+                <span>Completar Registro</span>
+                <i class="fa-solid fa-paper-plane"></i>
+              </button>
+            </form>
+          </div>
+
+          <!-- Contenedor del Ticket Digital (Oculto al inicio) -->
+          <div class="ticket-container-box" id="ticket-container-box" style="display: none;">
+            <div class="ticket-wrapper">
+              <div class="ticket-glow"></div>
+              <div class="ticket-card" id="digital-ticket">
+                <div class="ticket-header">
+                  <div class="ticket-logo">
+                    <img src="images/logo.svg" alt="Universidad Continental" class="ticket-logo-img">
+                    <span class="brand-divider">|</span>
+                    <span>EXPO<span class="gradient-text">TECH</span> 2026</span>
+                  </div>
+                  <div class="ticket-pass-type">PASE OFICIAL</div>
+                </div>
+                
+                <div class="ticket-body">
+                  <div class="ticket-info-grid">
+                    <div>
+                      <span class="ticket-label">Participante</span>
+                      <div class="ticket-val" id="t-fullname">Nombre del Alumno</div>
+                    </div>
+                    <div>
+                      <span class="ticket-label">Escuela</span>
+                      <div class="ticket-val" id="t-school">Escuela Profesional</div>
+                    </div>
+                  </div>
+                  
+                  <div class="ticket-info-grid">
+                    <div>
+                      <span class="ticket-label">Fecha</span>
+                      <div class="ticket-val">Octubre 15-16, 2026</div>
+                    </div>
+                    <div>
+                      <span class="ticket-label">Modalidad</span>
+                      <div class="ticket-val">Presencial / Virtual</div>
+                    </div>
+                  </div>
+                  
+                  <div class="ticket-footer">
+                    <div class="ticket-id-section">
+                      <span class="ticket-label">ID de Registro</span>
+                      <div class="ticket-val ticket-code-id" id="t-id">#ET26-XXXXX</div>
+                    </div>
+                    <div class="ticket-qr-section">
+                      <div class="qr-code-placeholder">
+                        <canvas id="qr-canvas" width="85" height="85"></canvas>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                
+                <div class="ticket-divider">
+                  <div class="divider-circle left"></div>
+                  <div class="divider-line"></div>
+                  <div class="divider-circle right"></div>
+                </div>
+                
+                <div class="ticket-instruction">
+                  <span>Muestra este ticket digital al ingresar al auditorio.</span>
+                </div>
+              </div>
+            </div>
+            
+            <div class="ticket-actions">
+              <button class="btn-primary" id="btn-download-ticket">
+                <i class="fa-solid fa-download"></i>
+                <span>Descargar Ticket (PNG)</span>
+              </button>
+              <button class="btn-secondary" id="btn-reset-form">
+                <i class="fa-solid fa-rotate-left"></i>
+                <span>Nuevo Registro</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#inicio" class="logo-wrapper">
+            <img src="images/logo.svg" alt="Universidad Continental" class="logo-img">
+            <span class="brand-divider">|</span>
+            <span>EXPO<span class="gradient-text">TECH</span> 2026</span>
+          </a>
+          <p class="footer-brand-text">
+            Organizado por la Escuela Profesional de Ingeniería de Sistemas e Informática. Liderando la educación tecnológica y forjando los profesionales del mañana.
+          </p>
+          <div class="social-links">
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Facebook de la Universidad Continental"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Twitter de la Universidad Continental"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="LinkedIn de la Universidad Continental"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Instagram de la Universidad Continental"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Youtube de la Universidad Continental"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+        
+        <div class="footer-nav">
+          <h3 class="footer-title">Enlaces Rápidos</h3>
+          <ul class="footer-links">
+            <li><a href="#inicio" class="footer-link-item">Inicio</a></li>
+            <li><a href="#ponentes" class="footer-link-item">Ponentes</a></li>
+            <li><a href="#inscripcion" class="footer-link-item">Inscripción</a></li>
+            <li><a href="#" class="footer-link-item">Políticas de Privacidad</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-contact">
+          <h3 class="footer-title">Contacto</h3>
+          <div class="footer-contact-info">
+            <div class="contact-item">
+              <i class="fa-solid fa-envelope"></i>
+              <span>expotech@continental.edu.pe</span>
+            </div>
+            <div class="contact-item">
+              <i class="fa-solid fa-phone"></i>
+              <span>+51 987 654 321</span>
+            </div>
+            <div class="contact-item">
+              <i class="fa-solid fa-location-dot"></i>
+              <span>Av. San Carlos 1980, Huancayo - Perú</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2026 ExpoTech. Todos los derechos reservados. Universidad Continental.</p>
+        <div class="footer-bottom-links">
+          <a href="#" class="footer-bottom-link">Términos</a>
+          <a href="#" class="footer-bottom-link">Privacidad</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== SIDEBAR INFO DRAWER ==================== -->
+  <div class="sidebar-drawer" id="info-drawer" aria-hidden="true">
+    <div class="drawer-overlay" id="drawer-overlay"></div>
+    <div class="drawer-content">
+      <div class="drawer-header">
+        <h3>Información del Evento</h3>
+        <button class="drawer-close" id="drawer-close" aria-label="Cerrar info">&times;</button>
+      </div>
+      <div class="drawer-body">
+        <div class="drawer-info-group">
+          <div class="drawer-icon-box"><i class="fa-solid fa-calendar-days"></i></div>
+          <div>
+            <h4>Fecha y Hora</h4>
+            <p>15 y 16 de Octubre del 2026</p>
+            <p class="drawer-subtext">09:00 AM - 06:00 PM</p>
+          </div>
+        </div>
+        <div class="drawer-info-group">
+          <div class="drawer-icon-box"><i class="fa-solid fa-map-location-dot"></i></div>
+          <div>
+            <h4>Lugar del Evento</h4>
+            <p>Auditorio Principal, Universidad Continental</p>
+            <p class="drawer-subtext">Av. San Carlos 1980, Huancayo - Perú</p>
+          </div>
+        </div>
+        <div class="drawer-info-group">
+          <div class="drawer-icon-box"><i class="fa-solid fa-users"></i></div>
+          <div>
+            <h4>Modalidad de Acceso</h4>
+            <p>Formato Híbrido (Presencial y Streaming)</p>
+          </div>
+        </div>
+        
+        <div class="drawer-agenda">
+          <h4>Agenda Principal</h4>
+          <ul class="agenda-list">
+            <li>
+              <span class="agenda-time">09:00 AM</span>
+              <span class="agenda-event">Apertura y Registro de Participantes</span>
+            </li>
+            <li>
+              <span class="agenda-time">10:00 AM</span>
+              <span class="agenda-event">Ponencia: IA en Desarrollo de Software</span>
+            </li>
+            <li>
+              <span class="agenda-time">02:00 PM</span>
+              <span class="agenda-event">Panel de Privacidad y Ciberseguridad</span>
+            </li>
+            <li>
+              <span class="agenda-time">04:30 PM</span>
+              <span class="agenda-event">Demo de Automatización DevOps & Cloud</span>
+            </li>
+          </ul>
+        </div>
+        
+        <div class="drawer-map-box">
+          <h4>Mapa de Auditorios</h4>
+          <div class="mock-map">
+            <i class="fa-solid fa-compass-drafting"></i>
+            <span>Auditorio Campus Huancayo (Edificio A)</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== SPEAKER DETAIL MODAL ==================== -->
+  <div class="modal" id="speaker-modal" aria-hidden="true">
+    <div class="modal-overlay" id="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="modal-close" id="modal-close" aria-label="Cerrar modal">&times;</button>
+      <div class="modal-body" id="modal-body-content">
+        <!-- Contenido dinámico generado por script.js -->
+      </div>
+    </div>
+  </div>
+
+  <!-- SweetAlert2 JavaScript via CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  
+  <!-- Custom Logic script -->
+  <script src="js/script.js"></script>
+</body>
+</html>
